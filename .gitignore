@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.development
+.env.production
+!.env.example
+!.env.template
+
+# User specific files
+sample-code/
+notebooks/example-writeup/
